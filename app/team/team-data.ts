@@ -13,12 +13,10 @@ export const teamLeadershipGroup: TeamMember[] = [
 export const financialPlanningGroup: TeamMember[] = [
   { name: "Ashikin", role: "Financial Plan", image: "/Financial-Plan-Ashikin.png" },
   { name: "Faten", role: "Financial Plan", image: "/Financial-Plan-Faten.png" },
-  { name: "Izzah", role: "Financial Plan", image: "/Financial-Plan-Izzah.png" },
   { name: "Jasper", role: "Financial Plan", image: "/Financial-Plan-Jasper.png" },
   { name: "Jeremy", role: "Financial Plan", image: "/Financial-Plan-Jeremy.png" },
   { name: "Jessica", role: "Financial Plan", image: "/Financial-Plan-Jessica.png" },
   { name: "Nurul", role: "Financial Plan", image: "/Financial-Plan-Nurul.png" },
-  { name: "Deena", role: "Financial Plan", image: "/Financial-Plan-Deena.png" },
 ];
 
 export const operationsSupportGroup: TeamMember[] = [
